@@ -48,6 +48,12 @@ skills/
 │   └── SKILL.md
 ├── idea-storm/
 │   └── SKILL.md
+├── soft-repo-care/
+│   ├── SKILL.md
+│   └── agents/openai.yaml
+├── hard-repo-care/
+│   ├── SKILL.md
+│   └── agents/openai.yaml
 ├── tiered-delegation/
 │   ├── SKILL.md
 │   └── references/
@@ -109,6 +115,8 @@ Keep the `name` short and stable. Make the `description` explain when the skill 
 - [grill-me-batch](skills/grill-me-batch/SKILL.md): Batch high-leverage design decisions into a self-contained local HTML review form, collect one copyable feedback payload, iterate only on unresolved dependencies, and require explicit approval before implementation.
 - [keep-going](skills/keep-going/SKILL.md): Resume a difficult or stalled task with fresh evidence and purposeful action, preserving the original goal and checking results before declaring completion.
 - [idea-storm](skills/idea-storm/SKILL.md): Generate unconventional ideas through four independent, low-effort perspectives, then synthesize without premature feasibility filtering.
+- [soft-repo-care](skills/soft-repo-care/SKILL.md) (manual only) — Clean up redundant code and stale files while keeping the existing architecture intact.
+- [hard-repo-care](skills/hard-repo-care/SKILL.md) (manual only) — Review the architecture, refactor across modules where justified, and verify critical workflows end to end.
 - [tiered-delegation](skills/tiered-delegation/SKILL.md): Keep a scarce high-judgment model on diagnosis, architecture, taste and acceptance; delegate bounded implementation and verification to abundant workers such as Codex CLI.
 - [three-blunt-mentors](skills/three-blunt-mentors/SKILL.md): Challenge research hypotheses and technical proposals with direct, evidence-based feedback inspired by Pauli, Feynman, and Rosalind Franklin. Identify overlooked approaches and tests that could change the judgment.
 - [ui-design-better](skills/ui-design-better/SKILL.md): Design and refine interfaces through product-specific composition, coherent visual language, purposeful motion, clear copy, and evidence-based review, with adjustable defaults that preserve creative freedom.

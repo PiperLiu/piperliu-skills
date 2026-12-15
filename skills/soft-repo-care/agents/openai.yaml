@@ -1,0 +1,5 @@
+interface:
+  display_name: "Soft Repo Care"
+  short_description: "Clean up code within the existing architecture"
+policy:
+  allow_implicit_invocation: false

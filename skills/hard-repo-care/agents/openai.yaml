@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hard Repo Care"
+  short_description: "Review and refactor architecture with regression tests"
+policy:
+  allow_implicit_invocation: false
