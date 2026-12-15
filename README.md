@@ -24,8 +24,10 @@ templates/
     └── SKILL.md
 skills/
 ├── ask-deeper/
+│   ├── agents/openai.yaml
 │   └── SKILL.md
 ├── be-zym/
+│   ├── agents/openai.yaml
 │   └── SKILL.md
 ├── svg-to-gif/
 │   ├── SKILL.md
@@ -39,26 +41,32 @@ skills/
 │       ├── examples.md
 │       └── method.md
 ├── explore-exploit/
+│   ├── agents/openai.yaml
 │   └── SKILL.md
 ├── grill-me-batch/
+│   ├── agents/openai.yaml
 │   ├── SKILL.md
 │   └── assets/
 │       └── review.html
 ├── keep-going/
+│   ├── agents/openai.yaml
 │   └── SKILL.md
 ├── idea-storm/
+│   ├── agents/openai.yaml
 │   └── SKILL.md
 ├── soft-repo-care/
-│   ├── SKILL.md
-│   └── agents/openai.yaml
+│   ├── agents/openai.yaml
+│   └── SKILL.md
 ├── hard-repo-care/
-│   ├── SKILL.md
-│   └── agents/openai.yaml
+│   ├── agents/openai.yaml
+│   └── SKILL.md
 ├── tiered-delegation/
+│   ├── agents/openai.yaml
 │   ├── SKILL.md
 │   └── references/
 │       └── codex-cli.md
 ├── three-blunt-mentors/
+│   ├── agents/openai.yaml
 │   ├── SKILL.md
 │   └── references/
 │       └── STORY.md
@@ -107,26 +115,33 @@ Keep the `name` short and stable. Make the `description` explain when the skill 
 
 ## Available Skills
 
-- [ask-deeper](skills/ask-deeper/SKILL.md): Uncover the deeper question behind a recurring discussion and suggest a small, concrete way to investigate it.
-- [be-zym](skills/be-zym/SKILL.md): Apply Zhang Yiming-inspired habits of low ego, independent judgment, empathy, imagination, practical execution, and patient iteration when requested.
-- [svg-to-gif](skills/svg-to-gif/SKILL.md): Render scripted 2D SVG frames into size-controlled looping GIFs, with dependency probes, consent-based setup, and toolchain drift checks. Use for a selected SVG-to-GIF pipeline; general animation, 3D rendering, and video generation use their own workflows.
-- [delta-transfer](skills/delta-transfer/SKILL.md): Infer the transferable improvement delta from a baseline A to a preferred counterpart B, then apply that direction to a new target C without copying B or erasing C's identity.
-- [explore-exploit](skills/explore-exploit/SKILL.md): Balance exploitation and exploration when proposing design alternatives, combining evidence-backed approaches with informative experiments and bold creative directions.
-- [grill-me-batch](skills/grill-me-batch/SKILL.md): Batch high-leverage design decisions into a self-contained local HTML review form, collect one copyable feedback payload, iterate only on unresolved dependencies, and require explicit approval before implementation.
-- [keep-going](skills/keep-going/SKILL.md): Resume a difficult or stalled task with fresh evidence and purposeful action, preserving the original goal and checking results before declaring completion.
-- [idea-storm](skills/idea-storm/SKILL.md): Generate unconventional ideas through four independent, low-effort perspectives, then synthesize without premature feasibility filtering.
-- [soft-repo-care](skills/soft-repo-care/SKILL.md) (manual only) — Clean up redundant code and stale files while keeping the existing architecture intact.
-- [hard-repo-care](skills/hard-repo-care/SKILL.md) (manual only) — Review the architecture, refactor across modules where justified, and verify critical workflows end to end.
-- [tiered-delegation](skills/tiered-delegation/SKILL.md): Keep a scarce high-judgment model on diagnosis, architecture, taste and acceptance; delegate bounded implementation and verification to abundant workers such as Codex CLI.
-- [three-blunt-mentors](skills/three-blunt-mentors/SKILL.md): Challenge research hypotheses and technical proposals with direct, evidence-based feedback inspired by Pauli, Feynman, and Rosalind Franklin. Identify overlooked approaches and tests that could change the judgment.
-- [ui-design-better](skills/ui-design-better/SKILL.md): Design and refine interfaces through product-specific composition, coherent visual language, purposeful motion, clear copy, and evidence-based review, with adjustable defaults that preserve creative freedom.
+### Manual only
+
+Invoke these skills by name, for example `$soft-repo-care`. In Codex, each skill disables implicit invocation in `agents/openai.yaml`.
+
+- [ask-deeper](skills/ask-deeper/SKILL.md) — Uncover the deeper question behind a recurring discussion and suggest a small, concrete way to investigate it.
+- [be-zym](skills/be-zym/SKILL.md) — Apply Zhang Yiming-inspired habits of low ego, independent judgment, empathy, imagination, practical execution, and patient iteration when requested.
+- [explore-exploit](skills/explore-exploit/SKILL.md) — Balance exploitation and exploration when proposing design alternatives, combining evidence-backed approaches with informative experiments and bold creative directions.
+- [grill-me-batch](skills/grill-me-batch/SKILL.md) — Batch high-leverage design decisions into a self-contained local HTML review form, collect one copyable feedback payload, iterate only on unresolved dependencies, and require explicit approval before implementation.
+- [keep-going](skills/keep-going/SKILL.md) — Resume a difficult or stalled task with fresh evidence and purposeful action, preserving the original goal and checking results before declaring completion.
+- [idea-storm](skills/idea-storm/SKILL.md) — Generate unconventional ideas through four independent, low-effort perspectives, then synthesize without premature feasibility filtering.
+- [tiered-delegation](skills/tiered-delegation/SKILL.md) — Let a lead agent handle diagnosis, design, and review while workers on a separate quota implement and test changes.
+- [three-blunt-mentors](skills/three-blunt-mentors/SKILL.md) — Challenge research hypotheses and technical proposals with direct, evidence-based feedback inspired by Pauli, Feynman, and Rosalind Franklin. Identify overlooked approaches and tests that could change the judgment.
+- [soft-repo-care](skills/soft-repo-care/SKILL.md) — Clean up redundant code and stale files while keeping the existing architecture intact.
+- [hard-repo-care](skills/hard-repo-care/SKILL.md) — Review the architecture, refactor across modules where justified, and verify critical workflows end to end.
+
+### Available for automatic selection
+
+- [svg-to-gif](skills/svg-to-gif/SKILL.md) — Render scripted 2D SVG frames into size-controlled looping GIFs when the task calls for an SVG-to-GIF pipeline.
+- [delta-transfer](skills/delta-transfer/SKILL.md) — Infer the transferable improvement delta from a baseline A to a preferred counterpart B, then apply that direction to a new target C without copying B or erasing C's identity.
+- [ui-design-better](skills/ui-design-better/SKILL.md) — Design and refine interfaces through product-specific composition, coherent visual language, purposeful motion, clear copy, and evidence-based review, with adjustable defaults that preserve creative freedom.
 
 ## Example
 
 ```yaml
 ---
 name: explore-exploit
-description: Balance exploitation and exploration when proposing candidate solutions during collaborative planning, design, or creative ideation.
+description: Use only when the user explicitly invokes explore-exploit to compare proven approaches with exploratory alternatives.
 ---
 ```
 

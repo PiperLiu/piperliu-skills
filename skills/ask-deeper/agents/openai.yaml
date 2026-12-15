@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Deeper"
+  short_description: "Find the deeper question behind a discussion"
+policy:
+  allow_implicit_invocation: false

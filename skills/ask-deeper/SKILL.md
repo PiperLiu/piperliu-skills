@@ -1,6 +1,6 @@
 ---
 name: ask-deeper
-description: Use when the user invokes /ask-deeper or asks to uncover an unasked question behind a recurring discussion about a complex problem, optimization, bug, math, or modeling.
+description: Use only when the user explicitly invokes ask-deeper to uncover a question behind a recurring discussion.
 ---
 
 # /ask-deeper

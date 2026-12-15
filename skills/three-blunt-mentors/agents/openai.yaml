@@ -1,0 +1,5 @@
+interface:
+  display_name: "Three Blunt Mentors"
+  short_description: "Challenge a proposal through three scientific perspectives"
+policy:
+  allow_implicit_invocation: false

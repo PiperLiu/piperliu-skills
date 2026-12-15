@@ -1,6 +1,6 @@
 ---
 name: be-zym
-description: Use when the user invokes /be-zym or asks for a Zhang Yiming-inspired approach to thinking and working. Apply low ego, independent judgment, empathy, imagination, practical execution, long-term patience, and continuous learning.
+description: Use only when the user explicitly invokes be-zym for a Zhang Yiming-inspired approach to thinking and working.
 ---
 
 # /be-zym

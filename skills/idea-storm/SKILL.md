@@ -1,6 +1,6 @@
 ---
 name: idea-storm
-description: Use when the user invokes idea-storm or wants divergent brainstorming, unconventional ideas, or free creative exploration across multiple perspectives. Not for converging on requirements or implementation plans.
+description: Use only when the user explicitly invokes idea-storm for divergent brainstorming across four independent perspectives.
 ---
 
 # Idea Storm

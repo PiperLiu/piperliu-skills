@@ -1,6 +1,6 @@
 ---
 name: three-blunt-mentors
-description: Use when the user invokes three-blunt-mentors, asks for the three mentors, or wants direct criticism of a research hypothesis or technical proposal, including counterexamples and overlooked approaches. Draw on Pauli, Feynman, and Rosalind Franklin to examine claims, mechanisms, and evidence.
+description: Use only when the user explicitly invokes three-blunt-mentors to critique a research hypothesis or technical proposal from three scientific perspectives.
 ---
 
 # Three Blunt Mentors

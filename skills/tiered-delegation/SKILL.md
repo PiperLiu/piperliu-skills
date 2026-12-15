@@ -1,6 +1,6 @@
 ---
 name: tiered-delegation
-description: Split work between a scarce, high-judgment agent (director) and abundant worker agents on a different quota, such as Codex CLI. Use when the current model or account has limited credits, a task needs heavy implementation, testing or repetitive verification, or the user asks to "let Codex do it", delegate, or save premium credits.
+description: Use only when the user explicitly invokes tiered-delegation to divide work between a lead agent and workers on a separate quota.
 ---
 
 # Tiered delegation

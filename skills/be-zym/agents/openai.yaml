@@ -1,0 +1,5 @@
+interface:
+  display_name: "Be ZYM"
+  short_description: "Apply Zhang Yiming's approach to thinking and work"
+policy:
+  allow_implicit_invocation: false

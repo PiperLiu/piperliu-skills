@@ -1,0 +1,5 @@
+interface:
+  display_name: "Keep Going"
+  short_description: "Resume a stalled task and verify the result"
+policy:
+  allow_implicit_invocation: false

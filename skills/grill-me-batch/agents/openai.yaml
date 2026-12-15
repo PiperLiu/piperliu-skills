@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Me Batch"
+  short_description: "Review design decisions in a single form before coding"
+policy:
+  allow_implicit_invocation: false

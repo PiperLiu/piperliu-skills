@@ -1,0 +1,5 @@
+interface:
+  display_name: "Idea Storm"
+  short_description: "Brainstorm ideas from four independent perspectives"
+policy:
+  allow_implicit_invocation: false

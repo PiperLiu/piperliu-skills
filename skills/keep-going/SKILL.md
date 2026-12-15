@@ -1,6 +1,6 @@
 ---
 name: keep-going
-description: Use when the user invokes /keep-going or asks the agent to persist through a difficult, stalled, or prematurely abandoned task and carry it through to a verified result.
+description: Use only when the user explicitly invokes keep-going to resume a stalled task and carry it through to a verified result.
 ---
 
 # Keep Going

@@ -1,6 +1,6 @@
 ---
 name: grill-me-batch
-description: Use before implementing a non-trivial feature, refactor, architecture change, or project when the user wants the design challenged and clarified without serial one-question-at-a-time chat. Inspect the available artifacts first, batch the material decisions into a self-contained local HTML review form with recommended options, collect one copyable feedback payload, iterate only on unresolved dependencies, and do not modify project code until the user explicitly approves the final design.
+description: Use only when the user explicitly invokes grill-me-batch to resolve design decisions through a review form before approving implementation.
 ---
 
 # Grill Me Batch
@@ -11,7 +11,7 @@ The core contract is **design first, implementation later**. During the grilling
 
 ## Use When
 
-Use this skill when:
+After the user explicitly invokes grill-me-batch, use the form when:
 
 - the user asks to “grill” or stress-test a design before coding;
 - a feature or refactor has several product or engineering decisions that require user judgment;

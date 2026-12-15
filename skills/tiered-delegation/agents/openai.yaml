@@ -1,0 +1,5 @@
+interface:
+  display_name: "Tiered Delegation"
+  short_description: "Delegate bounded work across separate agent quotas"
+policy:
+  allow_implicit_invocation: false
